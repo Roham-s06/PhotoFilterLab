@@ -1,4 +1,6 @@
-**[watch the demo (1:56)](./demo.mp4)**
+**[watch the demo (1:56)](https://github.com/user-attachments/assets/7f19631e-5425-4243-9b06-270013b62476)** · [download MP4](https://github.com/Roham-s06/PhotoFilterLab/raw/refs/heads/main/demo.mp4)
+
+https://github.com/user-attachments/assets/7f19631e-5425-4243-9b06-270013b62476
 
 # Photo Filter Lab
 
